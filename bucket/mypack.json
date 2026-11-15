@@ -1,16 +1,16 @@
 {
-  "version": "0.6.1",
+  "version": "0.7.0",
   "description": "Turn any website or local HTML project into a native desktop app",
   "homepage": "https://github.com/sinhong2011/mypack",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/sinhong2011/mypack/releases/download/v0.6.1/mypack-setup-0.6.1-amd64.exe#/setup.exe",
-      "hash": "3be64e986c06e3153754287ed64c6c6002faaa73d3bfd43e785c0788b604a83a"
+      "url": "https://github.com/sinhong2011/mypack/releases/download/v0.7.0/mypack-setup-0.7.0-amd64.exe#/setup.exe",
+      "hash": "9cddba0ca8363b67cc112b7f5628429458bf51d21db47ea5387f17baf20f27de"
     },
     "arm64": {
-      "url": "https://github.com/sinhong2011/mypack/releases/download/v0.6.1/mypack-setup-0.6.1-arm64.exe#/setup.exe",
-      "hash": "b308658e5d625262f9ddb6ed671b3ad591ad1ecda94df98668e019b9989193ba"
+      "url": "https://github.com/sinhong2011/mypack/releases/download/v0.7.0/mypack-setup-0.7.0-arm64.exe#/setup.exe",
+      "hash": "45440da184d7615f54c77099e8c6d78c209c56f08ceaf58a4844a64855bae209"
     }
   },
   "installer": {
